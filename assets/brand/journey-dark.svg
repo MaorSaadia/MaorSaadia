@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="218" viewBox="0 0 1200 218" role="img" aria-labelledby="title">
+  <title id="title">Maor Saadia’s journey from software engineering at SCE to independent digital ventures</title>
+  <linearGradient id="line"><stop stop-color="#34D399"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <rect x="1" y="1" width="1198" height="216" rx="24" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="200" y="68.5" width="800" height="3" fill="url(#line)"/>
+  <style>
+    .short {display:none}
+    @media (max-width:580px) {
+      .full {display:none}
+      .short {display:inline}
+      .date {font-size:38px; letter-spacing:-1px}
+    }
+  </style>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g transform="translate(200 70)" color="#57E1B3">
+      <circle r="38" stroke="currentColor" stroke-opacity=".35" fill="#161B22"/>
+      <circle r="31" fill="currentColor" fill-opacity=".1"/>
+      <path d="M1 9l11-6 11 6-11 6ZM5 12v5q7 6 14 0v-5M22 10v7" transform="translate(-17.4 -17.4) scale(1.45)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text class="date" y="80" font-weight="600" font-size="24" fill="currentColor">2020–2024</text>
+      <text class="full" y="114" font-size="27" font-weight="600" fill="#F0F6FC">B.Sc. at SCE</text>
+      <text class="short" y="126" font-size="43" font-weight="600" fill="#F0F6FC">SCE</text>
+    </g>
+    <g transform="translate(600 70)" color="#57E1B3">
+      <circle r="38" stroke="currentColor" stroke-opacity=".35" fill="#161B22"/>
+      <circle r="31" fill="currentColor" fill-opacity=".1"/>
+      <path d="M2 11 12 2l10 9m-17-1v11h14V10m-9 11v-7h4v7" transform="translate(-17.4 -17.4) scale(1.45)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text class="date" y="80" font-weight="600" font-size="24" fill="currentColor">2024</text>
+      <text class="full" y="114" font-size="27" font-weight="600" fill="#F0F6FC">FindeRent</text>
+      <text class="short" y="126" font-size="43" font-weight="600" fill="#F0F6FC">FindeRent</text>
+    </g>
+    <g transform="translate(1000 70)" color="#C0ACFF">
+      <circle r="38" stroke="currentColor" stroke-opacity=".35" fill="#161B22"/>
+      <circle r="31" fill="currentColor" fill-opacity=".1"/>
+      <path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 3l-4 18" transform="translate(-17.4 -17.4) scale(1.45)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text class="date" y="80" font-weight="600" font-size="24" fill="currentColor">2024<tspan class="full">–Present</tspan><tspan class="short">–now</tspan></text>
+      <text class="full" y="114" font-size="27" font-weight="600" fill="#F0F6FC">Digital ventures</text>
+      <text class="short" y="126" font-size="43" font-weight="600" fill="#F0F6FC">Ventures</text>
+    </g>
+  </g>
+</svg>
