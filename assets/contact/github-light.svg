@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="46" viewBox="0 0 154 46" role="img" aria-label="GitHub">
+  <rect x=".75" y=".75" width="152.5" height="44.5" rx="11" fill="#FFFFFF" stroke="#D3DCE6" stroke-width="1.5"/>
+  <g transform="translate(15 12) scale(.9)" color="#047857"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.09-.73.09-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.18 0 0 1.01-.33 3.3 1.23A11.5 11.5 0 0 1 12 6.28c1.02 0 2.04.14 3 .41 2.29-1.56 3.3-1.23 3.3-1.23.66 1.65.25 2.88.12 3.18a4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.48 5.92.43.38.81 1.1.81 2.22v3.31c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></g>
+  <text x="46" y="29" fill="#10182B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">GitHub</text>
+  <path d="M127 28l10-10m-10 0h10v10" fill="none" stroke="#6A778A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

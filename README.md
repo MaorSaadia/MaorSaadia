@@ -1,34 +1,125 @@
-<div align="center">
-  <img src="https://miro.medium.com/v2/resize:fit:1400/0*FGD6BUzzZs1VJLuY.gif" alt="MasterHead" style="width: 800px; height: 350px; border: 3px solid #ccc; border-radius: 50%;">
-</div>
-<h1 align="center">Hi 👋, I'm Maor Saadia</h1>
-<h3 align="center">Software Engineer Developer with expertise in Frontend, Backend, and App development, specializing in the MERN Stack. throughout the years, I have gained extensive hands-on experience in React/React Native through numerous personal projects, further honing my skills in these frameworks. I continuously seek to expand my knowledge in new technologies.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=maorsaadia&label=Profile%20views&color=0e75b6&style=flat" alt="maorsaadia" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=maorsaadia" alt="maorsaadia" /></a> </p>
-
-- 🔭 I’m currently working on [FindeRent](https://github.com/FinderRent/FinderRent.git)
-
-- 🌱 I’m currently learning **Docker & Kubernetes, TypeScript**
-
-- 👨‍💻 All of my projects are available at [https://maor-saadia-new-portfolio.vercel.app/](https://maor-saadia-portfolio.vercel.app/)
-
-- 💬 Ask me about **MERN**
-
-- 📫 How to reach me **maorsa9@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/maorsaadia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maor saadia" height="30" width="40" /></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/hero-light.svg">
+    <img width="100%" src="assets/brand/hero-light.svg" alt="Maor Saadia — Software Engineering Graduate | Full-Stack Developer. Building web applications, data-driven platforms, and practical solutions for real-world problems.">
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## <img src="assets/icons/about.svg" width="25" align="center" alt=""> About me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=maorsaadia&show_icons=true&locale=en&layout=compact" alt="maorsaadia" /></p>
+I’m **Maor Saadia**, a full-stack developer based in **Beer Sheva, Israel**. I graduated from Shamoon College of Engineering (SCE) in 2024 with a B.Sc. in Software Engineering.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=maorsaadia&show_icons=true&locale=en" alt="maorsaadia" /></p>
+I built MSJournal and MishBaby independently. My work on trading analytics and AI-assisted publishing reflects my interest in **information systems**, **data analytics** and **business process automation**.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=maorsaadia&" alt="maorsaadia" /></p>
+## <img src="assets/icons/projects.svg" width="25" align="center" alt=""> Featured projects
 
+<p>
+  <a href="https://www.msjournal.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/msjournal-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects/msjournal-light.png">
+      <img width="100%" src="assets/projects/msjournal-light.png" alt="MSJournal dashboard with a trading calendar and performance charts using demo data">
+    </picture>
+  </a>
+</p>
+
+**MSJournal** is a futures trading journal and analytics SaaS platform. Traders import Tradovate CSVs, track prop firm accounts and review trades on a calendar. The app includes subscription management and performance dashboards like the one shown above with demo data.
+
+**Stack** · Next.js, TypeScript, Tailwind CSS, PostgreSQL, Neon and Drizzle ORM
+
+[Visit MSJournal ↗](https://www.msjournal.app/) &nbsp; · &nbsp; [Source code](https://github.com/MaorSaadia/MSJournal)
+
+<p>
+  <a href="https://www.mishbaby.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/mishbaby-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects/mishbaby-light.png">
+      <img width="100%" src="assets/projects/mishbaby-light.png" alt="MishBaby storefront with product search, parenting guides and best sellers">
+    </picture>
+  </a>
+</p>
+
+**MishBaby** helps parents discover baby products through affiliate links and practical guides. Parents can search Amazon and AliExpress, sign in and save favorites. I integrated Gemini into the publishing workflow to help draft guides and product descriptions.
+
+**Stack** · Next.js, TypeScript, Tailwind CSS, Sanity, Supabase and Gemini
+
+[Visit MishBaby ↗](https://www.mishbaby.com/) &nbsp; · &nbsp; [Source code](https://github.com/MaorSaadia/MishBaby-V2)
+
+<p>
+  <a href="https://www.youtube.com/watch?v=qAoGZq1lOSU">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/finderent-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects/finderent-light.png">
+      <img width="100%" src="assets/projects/finderent-light.png" alt="FindeRent mobile screens showing a property listing, the apartment map and nearby rentals">
+    </picture>
+  </a>
+</p>
+
+**FindeRent** was my software engineering graduation project at SCE. The mobile app connects students with landlords. Students can search for apartments near campus on an interactive map, open a listing and message the landlord in real time.
+
+**Stack** · React Native, Expo, Node.js, Express, MongoDB and Socket.IO
+
+[Watch the demo ↗](https://www.youtube.com/watch?v=qAoGZq1lOSU) &nbsp; · &nbsp; [Source code](https://github.com/MaorSaadia/FinderRent)
+
+## <img src="assets/icons/stack.svg" width="25" align="center" alt=""> Technology stack
+
+<img src="assets/icons/languages.svg" width="28" align="center" alt=""> &nbsp; **Languages** &nbsp; TypeScript · JavaScript · Python · SQL
+
+<img src="assets/icons/frontend.svg" width="28" align="center" alt=""> &nbsp; **Frontend** &nbsp; React · Next.js · HTML · CSS · Tailwind CSS
+
+<img src="assets/icons/backend.svg" width="28" align="center" alt=""> &nbsp; **Backend** &nbsp; Node.js · REST APIs · Socket.IO
+
+<img src="assets/icons/databases.svg" width="28" align="center" alt=""> &nbsp; **Databases** &nbsp; PostgreSQL · MongoDB · Supabase · Neon
+
+<img src="assets/icons/tools.svg" width="28" align="center" alt=""> &nbsp; **Tools** &nbsp; Git · GitHub · Drizzle ORM · Sanity · Vercel
+
+<img src="assets/icons/ai.svg" width="28" align="center" alt=""> &nbsp; **AI** &nbsp; Gemini API · AI-assisted development
+
+## <img src="assets/icons/journey.svg" width="25" align="center" alt=""> Professional journey
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/journey-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/journey-light.svg">
+    <img width="100%" src="assets/brand/journey-light.svg" alt="2020–2024, B.Sc. at SCE. 2024, FindeRent. 2024–present, independent digital ventures.">
+  </picture>
+</p>
+
+I studied software engineering at SCE from **2020 to 2024** and completed FindeRent as my graduation project. Since **2024**, I’ve been building and running my own digital ventures.
+
+## <img src="assets/icons/activity.svg" width="25" align="center" alt=""> GitHub activity
+
+<p>
+  <a href="https://github.com/MaorSaadia?tab=repositories&amp;sort=updated">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/activity/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/activity/light.svg">
+      <img width="100%" src="assets/activity/light.svg" alt="GitHub activity across 26 full weeks. Mint squares mark days with contributions.">
+    </picture>
+  </a>
+</p>
+
+[Browse recently updated repositories ↗](https://github.com/MaorSaadia?tab=repositories&sort=updated)
+
+## <img src="assets/icons/contact.svg" width="25" align="center" alt=""> Contact
+
+I’m happy to talk about full-stack development, SaaS and AI integrations. Reach me at [maorsa9@gmail.com](mailto:maorsa9@gmail.com).
+
+<p>
+  <a href="https://www.linkedin.com/in/maorsaadia/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/linkedin-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/contact/linkedin-light.svg">
+    <img src="assets/contact/linkedin-light.svg" alt="LinkedIn" width="122">
+  </picture></a>
+  <a href="mailto:maorsa9@gmail.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/contact/email-light.svg">
+    <img src="assets/contact/email-light.svg" alt="Email Maor Saadia" width="122">
+  </picture></a>
+  <a href="https://github.com/MaorSaadia"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contact/github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/contact/github-light.svg">
+    <img src="assets/contact/github-light.svg" alt="GitHub" width="122">
+  </picture></a>
+</p>

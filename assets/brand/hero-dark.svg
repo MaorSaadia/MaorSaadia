@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 374" width="1200" height="374" role="img" aria-labelledby="title desc">
+  <title id="title">Maor Saadia — Software Engineering Graduate | Full-Stack Developer</title>
+  <desc id="desc">Building web applications, data-driven platforms, and practical solutions for real-world problems. An MS monogram floats above three connected layers.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".35">
+      <stop stop-color="#161B22"/><stop offset=".65" stop-color="#0D1117"/><stop offset="1" stop-color="#101822"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".9" y2=".8">
+      <stop stop-color="#BBFFEA"/><stop offset=".45" stop-color="#34D399"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#214542"/><stop offset=".57" stop-color="#142B30"/><stop offset="1" stop-color="#24223F"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2="0">
+      <stop stop-color="#238774"/><stop offset=".49" stop-color="#22535A"/><stop offset=".51" stop-color="#363765"/><stop offset="1" stop-color="#7555B0"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#34D399" stop-opacity=".20"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#A78BFA" stop-opacity=".24"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity=".08"/><stop offset=".47" stop-color="white" stop-opacity=".05"/><stop offset=".79" stop-color="white"/>
+    </linearGradient>
+    <mask id="mesh"><rect width="1200" height="374" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="374" rx="26"/></clipPath>
+    <pattern id="grid" width="72" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 0 72 42M0 42 72 0" stroke="#829BAE" opacity=".16" fill="none"/>
+    </pattern>
+    <path id="tile" d="M-132 -8 -14 -75Q0 -83 14 -75L132 -8Q146 0 132 8L14 75Q0 83 -14 75L-132 8Q-146 0 -132 -8Z"/>
+    <path id="wires" d="M-305 -68h55l81 47h77M-320 59h69l75 -43h85M-210 173v-37l121 -70V32M-112 206v-52l92 -53V54M188 199v-55l-98 -57V38M295 112h-67l-117 -68M285 -33h-83l-82 47M223 -175v81l-99 57M-158 -192v94l93 54"/>
+    <g id="node">
+      <circle r="10" fill="currentColor" opacity=".12"/><circle r="4" stroke="currentColor" stroke-width="2" fill="#0D1117"/>
+    </g>
+    <path id="cross" d="M-6 0H6M0 -6V6" stroke="#8B949E" opacity=".58" stroke-width="1.6"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse {animation: breathe 5s ease-in-out infinite}
+        .signal {animation: transmit 10s linear infinite}
+        @keyframes breathe {50% {opacity:.3}}
+        @keyframes transmit {to {stroke-dashoffset:-400}}
+      }
+      .compact {display:none}
+      @media (max-width:580px) {
+        .wide {display:none}
+        .circuit {transform:translate(975px, 194px)}
+        .circuit .traces {opacity:.25}
+        .compact {display:inline}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="374" fill="url(#base)"/>
+    <ellipse cx="918" cy="106" rx="320" ry="220" fill="url(#aura)"/>
+    <ellipse cx="1050" cy="305" rx="337" ry="240" fill="url(#haze)"/>
+    <rect width="1200" height="374" fill="url(#grid)" mask="url(#mesh)"/>
+    <g class="circuit" transform="translate(946 194)" fill="none" stroke-width="1.6" stroke-linejoin="round">
+      <g class="traces">
+        <use xlink:href="#wires" stroke="url(#edge)" opacity=".48"/>
+        <use xlink:href="#wires" class="signal" stroke="url(#edge)" stroke-width="2.5" stroke-dasharray="24 376" stroke-linecap="round"/>
+        <g color="#34D399">
+          <use xlink:href="#node" x="-250" y="-68"/><use xlink:href="#node" x="-251" y="59"/>
+          <use xlink:href="#node" x="-158" y="-98"/><use xlink:href="#node" x="169" y="-63"/>
+        </g>
+        <g color="#A78BFA">
+          <use xlink:href="#node" x="-112" y="154"/><use xlink:href="#node" x="202" y="-33"/>
+          <use xlink:href="#node" x="188" y="144"/><use xlink:href="#node" x="-165" y="110"/>
+        </g>
+      </g>
+      <use xlink:href="#tile" y="46" transform="scale(1.22 1.14)" stroke="#A78BFA" stroke-dasharray="5 6" opacity=".52"/>
+      <use xlink:href="#tile" y="54" fill="#332958" fill-opacity=".8" stroke="#A78BFA"/>
+      <use xlink:href="#tile" y="47" fill="#1A1E36" stroke="#A78BFA"/>
+      <use xlink:href="#tile" y="47" transform="scale(.88 1)" stroke="#A78BFA" opacity=".32"/>
+      <use xlink:href="#tile" y="17" fill="url(#rim)" stroke="url(#edge)"/>
+      <use xlink:href="#tile" y="9" fill="#162933" stroke="url(#edge)"/>
+      <use xlink:href="#tile" y="9" transform="scale(.88 1)" stroke="#34D399" opacity=".5"/>
+      <use xlink:href="#tile" y="-24" fill="url(#rim)" stroke="url(#edge)"/>
+      <use xlink:href="#tile" y="-34" fill="url(#glass)" stroke="url(#edge)" stroke-width="2.7"/>
+      <use xlink:href="#tile" transform="translate(0 -34) scale(.91)" stroke="url(#edge)" stroke-width="1" opacity=".45"/>
+      <!-- Interlocking, chamfered initials -->
+      <g transform="translate(-61 -58) skewX(-12)" fill="url(#edge)">
+        <path d="M0 48V0h13l18 23L49 0h13v48H48V21L31 42 14 21v27Z M69 48V36h36l4 -4 -4 -3H80L69 19v-8L81 0h43v12H87l-4 4 4 3h25l11 10v8l-12 11Z"/>
+      </g>
+      <g class="pulse" stroke-linecap="round" stroke-width="3">
+        <path d="M-110 0l19 11m5 3 6 3" stroke="#A0FFE2"/>
+        <path d="M110 44l-19 11m-5 3 -6 3" stroke="#D3BEFF"/>
+        <path d="M-56 94l12 7" stroke="#BDA1FF"/>
+      </g>
+    </g>
+    <use xlink:href="#cross" x="1134" y="54"/><use xlink:href="#cross" x="729" y="52"/>
+    <use xlink:href="#cross" x="662" y="324"/><use xlink:href="#cross" x="1164" y="258"/>
+    <g transform="translate(62 0)" font-family="Arial, Helvetica, sans-serif">
+      <g class="compact">
+        <text x="-5" y="138" fill="#F0F6FC" font-size="106" font-weight="700" letter-spacing="-5">Maor Saadia</text>
+        <text y="222" fill="#57E1B3" font-size="43" font-weight="600" letter-spacing="-1.6">Software Engineering Graduate</text>
+        <text y="288" fill="#C0ACFF" font-size="44" font-weight="600" letter-spacing="-1">Full-Stack Developer</text>
+      </g>
+      <g class="wide">
+        <path d="M0 54h54" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+        <path d="M68 54h14" stroke="#A78BFA" stroke-width="5" stroke-linecap="round"/>
+        <text x="-4" y="148" fill="#F0F6FC" font-size="86" font-weight="700" letter-spacing="-4">Maor Saadia</text>
+        <text y="204" fill="#57E1B3" font-size="26" font-weight="600" letter-spacing="-.6">Software Engineering Graduate <tspan fill="#8B949E">|</tspan> <tspan fill="#C0ACFF">Full-Stack Developer</tspan></text>
+        <text y="267" fill="#B1BCC8" font-size="25" letter-spacing="-.25">Building web applications, data-driven platforms,</text>
+        <text y="303" fill="#B1BCC8" font-size="25" letter-spacing="-.25">and practical solutions for real-world problems.</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="372" rx="25" stroke="#30363D" stroke-width="2" fill="none"/>
+</svg>
