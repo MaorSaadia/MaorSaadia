@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 374" width="1200" height="374" role="img" aria-labelledby="title desc">
   <title id="title">Maor Saadia — Software Engineering Graduate | Full-Stack Developer</title>
-  <desc id="desc">Building web applications, data-driven platforms, and practical solutions for real-world problems. An MS monogram floats above three connected layers.</desc>
+  <desc id="desc">I build websites, mobile apps, and SaaS products from the first prototype to deployment. An MS monogram floats above three connected layers.</desc>
   <defs>
     <linearGradient id="base" x2="1" y2=".35">
       <stop stop-color="#161B22"/><stop offset=".65" stop-color="#0D1117"/><stop offset="1" stop-color="#101822"/>
@@ -101,8 +101,8 @@
         <path d="M68 54h14" stroke="#A78BFA" stroke-width="5" stroke-linecap="round"/>
         <text x="-4" y="148" fill="#F0F6FC" font-size="86" font-weight="700" letter-spacing="-4">Maor Saadia</text>
         <text y="204" fill="#57E1B3" font-size="26" font-weight="600" letter-spacing="-.6">Software Engineering Graduate <tspan fill="#8B949E">|</tspan> <tspan fill="#C0ACFF">Full-Stack Developer</tspan></text>
-        <text y="267" fill="#B1BCC8" font-size="25" letter-spacing="-.25">Building web applications, data-driven platforms,</text>
-        <text y="303" fill="#B1BCC8" font-size="25" letter-spacing="-.25">and practical solutions for real-world problems.</text>
+        <text y="267" fill="#B1BCC8" font-size="25" letter-spacing="-.25">I build websites, mobile apps, and SaaS products</text>
+        <text y="303" fill="#B1BCC8" font-size="25" letter-spacing="-.25">from the first prototype to deployment.</text>
       </g>
     </g>
   </g>

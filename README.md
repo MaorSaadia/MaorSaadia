@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/brand/hero-light.svg">
-    <img width="100%" src="assets/brand/hero-light.svg" alt="Maor Saadia — Software Engineering Graduate | Full-Stack Developer. Building web applications, data-driven platforms, and practical solutions for real-world problems.">
+    <img width="100%" src="assets/brand/hero-light.svg" alt="Maor Saadia — Software Engineering Graduate | Full-Stack Developer. I build websites, mobile apps, and SaaS products from the first prototype to deployment.">
   </picture>
 </p>
 
@@ -10,7 +10,7 @@
 
 I’m **Maor Saadia**, a full-stack developer based in **Beer Sheva, Israel**. I graduated from Shamoon College of Engineering (SCE) in 2024 with a B.Sc. in Software Engineering.
 
-I built MSJournal and MishBaby independently. My work on trading analytics and AI-assisted publishing reflects my interest in **information systems**, **data analytics** and **business process automation**.
+I build **web and mobile applications** end to end. I design user interfaces, write APIs, model data, and deploy the finished product. I built MSJournal and MishBaby independently, including features like subscription billing and AI-assisted publishing.
 
 ## <img src="assets/icons/projects.svg" width="25" align="center" alt=""> Featured projects
 
@@ -75,18 +75,6 @@ I built MSJournal and MishBaby independently. My work on trading analytics and A
 <img src="assets/icons/tools.svg" width="28" align="center" alt=""> &nbsp; **Tools** &nbsp; Git · GitHub · Drizzle ORM · Sanity · Vercel
 
 <img src="assets/icons/ai.svg" width="28" align="center" alt=""> &nbsp; **AI** &nbsp; Gemini API · AI-assisted development
-
-## <img src="assets/icons/journey.svg" width="25" align="center" alt=""> Professional journey
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/journey-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/brand/journey-light.svg">
-    <img width="100%" src="assets/brand/journey-light.svg" alt="2020–2024, B.Sc. at SCE. 2024, FindeRent. 2024–present, independent digital ventures.">
-  </picture>
-</p>
-
-I studied software engineering at SCE from **2020 to 2024** and completed FindeRent as my graduation project. Since **2024**, I’ve been building and running my own digital ventures.
 
 ## <img src="assets/icons/activity.svg" width="25" align="center" alt=""> GitHub activity
 
